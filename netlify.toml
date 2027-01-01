@@ -1,0 +1,4 @@
+# App sans étape de construction : le dossier est publié tel quel.
+[build]
+  command = "true"
+  publish = "."
