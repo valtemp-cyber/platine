@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#111b21">
+<meta name="description" content="Platine, un lecteur musical personnel pour YouTube.">
+<title>Platine</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body class="no-track">
+<nav id="nav" aria-label="Navigation"></nav>
+<div id="content">
+  <header id="topbar">
+    <form id="search" role="search">
+      <input id="q" type="search" aria-label="Chercher un titre ou coller un lien YouTube" placeholder="Titre, artiste ou lien YouTube" autocomplete="off" enterkeyhint="search" maxlength="300">
+      <button type="submit" class="icon" aria-label="Chercher"></button>
+    </form>
+    <a id="settings-link" class="icon" href="#/reglages" aria-label="Réglages"></a>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <div id="sheet" role="dialog" aria-labelledby="sheet-title" hidden></div>
+  <div id="toast" role="status"></div>
+</div>
+<section id="video" aria-label="Vidéo"><div id="yt"></div><p id="video-empty">La vidéo s’affichera ici.</p></section>
+<aside id="queue" aria-label="File d’attente"></aside>
+<footer id="bar" aria-label="Lecture"></footer>
+<noscript>Platine a besoin de JavaScript.</noscript>
+</body>
+</html>
